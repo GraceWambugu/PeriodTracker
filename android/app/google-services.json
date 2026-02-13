@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "730095947419",
+    "project_id": "periodtracker-82c6b",
+    "storage_bucket": "periodtracker-82c6b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:730095947419:android:b009e72703dfc652d4003e",
+        "android_client_info": {
+          "package_name": "com.example.period_tracking"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "730095947419-qjeogj4m4etd3slsch702gdnvkbr0hrf.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDydAmrAXDhIVpGozKzTeLlfGjjwpud3aw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "730095947419-qjeogj4m4etd3slsch702gdnvkbr0hrf.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "730095947419-n9q2boen60vad60s0gne6uq039l65u0t.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.periodTracking"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
